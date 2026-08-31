@@ -1,0 +1,23 @@
+Discente: Julia Tsushima Muller
+
+Docente: Amanda Paul Dull
+
+
+[![Simular no Tinkercad](https://www.tinkercad.com/things/lzlos2NDBrb-epic-inari/editel?sharecode=LUro8A7ykeQRBKOlVstbhmtbZld5ZHjrq4Px1T43VRI)]
+
+## Enunciado: Controle de Microservo com Potenciômetro
+
+O objetivo é demonstrar, de forma simples, como o Arduino pode ler uma entrada analógica e utilizá-la para controlar um dispositivo eletrônico, nesse caso, o movimento de um servo motor.
+
+
+## Materiais necessários
+
+| Qtd | Componente |
+|-----|------------|
+| 1 | Placa Arduino UNO |
+| 1 | Cabo USB |
+| 1 | Protoboard |
+| 1 | Micro servo Posicional |
+| 1 | Potenciômetro 250 kΩ  |
+
+
